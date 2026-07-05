@@ -1,0 +1,32 @@
+.hero{
+    display: flex;
+    background-color:lightcyan;
+    padding: 20px;
+}
+.hero_content{
+flex: 1;
+text-align: center;
+text-alin
+}
+
+.img-container{
+   flex: 2;
+   
+   
+}
+.img-container img{
+    width: 100%;
+    
+}
+.hero_content button{
+    background-color: cadetblue;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 5px 20px;
+
+}
+.hero_content button:hover{
+    background-color: chartreuse;
+}
+
+}
